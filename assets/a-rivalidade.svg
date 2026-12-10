@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#f6f4ef"/>
+<path d="M0 0H650C570 170 730 300 610 450S550 700 650 900H0Z" fill="#123c78" opacity=".08"/>
+<path d="M1600 0H950C1030 170 870 300 990 450S1050 700 950 900H1600Z" fill="#d5ad24" opacity=".13"/>
+<path d="M650 -30C770 130 770 260 800 400S830 680 950 930" fill="none" stroke="#123c78" stroke-width="34" opacity=".9"/>
+<path d="M610 -30C730 130 730 260 760 400S790 680 910 930" fill="none" stroke="#d5ad24" stroke-width="5" opacity=".95"/>
+<path d="M950 -30C830 130 830 260 800 400S770 680 650 930" fill="none" stroke="#123c78" stroke-width="5" opacity=".45"/>
+<text x="800" y="390" text-anchor="middle" fill="#171717" font-family="Arial,Helvetica,sans-serif" font-size="44" font-weight="700" letter-spacing="10">MAIS QUE UM JOGO</text>
+<text x="800" y="510" text-anchor="middle" fill="#123c78" font-family="Georgia,serif" font-size="112" font-weight="700">a Rivalidade</text>
+<text x="800" y="585" text-anchor="middle" fill="#555" font-family="Arial,Helvetica,sans-serif" font-size="24" letter-spacing="7">PEDRO SANTOS · REFLEXÕES SOBRE FUTSAL</text>
+</svg>
